@@ -1,0 +1,70 @@
+import { Lead } from '../types/crm';
+
+export const MOCK_LEADS: Lead[] = [
+  {
+    id: '1',
+    name: 'Sarah Jenkins',
+    email: 'sarah.j@techflow.io',
+    phone: '+1 (555) 123-4567',
+    company: 'TechFlow Solutions',
+    industry: 'Software',
+    dealValue: 15000,
+    source: 'LinkedIn',
+    stage: 'New Lead',
+    status: 'Hot',
+    probability: 85,
+    suggestedNextAction: 'Send introductory email',
+    createdAt: new Date(Date.now() - 2 * 24 * 60 * 60 * 1000).toISOString(), // 2 days ago
+  },
+  {
+    id: '2',
+    name: 'Michael Chen',
+    email: 'mchen@globalretail.com',
+    phone: '+1 (555) 987-6543',
+    company: 'Global Retail Corp',
+    industry: 'Retail',
+    dealValue: 45000,
+    source: 'Referral',
+    stage: 'Meeting Scheduled',
+    status: 'Warm',
+    probability: 60,
+    suggestedNextAction: 'Prepare discovery questions',
+    createdAt: new Date(Date.now() - 10 * 24 * 60 * 60 * 1000).toISOString(),
+    aiInsights: {
+      companyBackground: 'Global Retail Corp is a leading distributor in the APAC region expanding to US markets.',
+      talkingPoints: ['Supply chain optimization', 'Inventory management AI'],
+      discoveryQuestions: ['How do you currently handle cross-border logistics?']
+    }
+  },
+  {
+    id: '3',
+    name: 'Emily Rodriguez',
+    email: 'emily@healthpulse.md',
+    phone: '+1 (555) 444-3333',
+    company: 'HealthPulse Systems',
+    industry: 'Healthcare',
+    dealValue: 28000,
+    source: 'Website',
+    stage: 'Qualified',
+    status: 'Hot',
+    probability: 75,
+    suggestedNextAction: 'Schedule technical demo',
+    createdAt: new Date(Date.now() - 5 * 24 * 60 * 60 * 1000).toISOString(),
+  },
+  {
+    id: '4',
+    name: 'David Wilson',
+    email: 'david.w@fintech-pros.com',
+    phone: '+1 (555) 222-1111',
+    company: 'FinTech Pros',
+    industry: 'Finance',
+    dealValue: 62000,
+    source: 'Cold Outreach',
+    stage: 'Proposal Sent',
+    status: 'Warm',
+    probability: 45,
+    suggestedNextAction: 'Follow up on proposal feedback',
+    createdAt: new Date(Date.now() - 15 * 24 * 60 * 60 * 1000).toISOString(),
+    lastContactedAt: new Date(Date.now() - 4 * 24 * 60 * 60 * 1000).toISOString(),
+  }
+];
